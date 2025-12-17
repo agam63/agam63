@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 <a href=#><img src="converter.svg"></a>
 <img src="https://profile-counter.glitch.me/insolitum/count.svg" />
 
-<h1 align="center">Hi 👋, I'm Gourav chalotra</h1>
+<h1 align="center">Hi 👋, I'm Agam singh</h1>
 <h3 align="center">Developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=gourav-chalotra&label=Profile%20views&color=0e75b6&style=flat" alt="gourav-chalotra" /> </p>
@@ -30,15 +30,15 @@ Here are some ideas to get you started:
 
 - 🌱 I’m currently learning **DSA ,C++ and C**
 
-- 👨‍💻 All of my projects are available at [https://github.com/gourav-chalotra](https://github.com/gourav-chalotra)
+- 👨‍💻 All of my projects are available at [https://github.com/agam63](https://github.com/agam63)
 
 - 💬 Ask me about **DSA**
 
-- 📫 How to reach me **gouravchalotra4141@gmail.com**
+- 📫 How to reach me **www.agamsingh,com@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/gouravchalotra/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/gouravchalotra/" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/gouravchalotra/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="[[https://www.linkedin.com/in/gouravchalotra](https://www.linkedin.com/in/agam-singh-680000299/)](https://www.linkedin.com/in/agam-singh-680000299/)/" height="30" width="40" /></a>
 <a href="https://www.codechef.com/users/https://www.codechef.com/users/gouravchalotra" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="https://www.codechef.com/users/gouravchalotra" height="30" width="40" /></a>
 </p>
 
